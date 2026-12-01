@@ -1,0 +1,90 @@
+{
+  "config": {
+    "mode": "full",
+    "datasets": [
+      "cifar10",
+      "stl10",
+      "pets"
+    ],
+    "n_classes": {
+      "cifar10": 10,
+      "stl10": 10,
+      "pets": 37
+    },
+    "n_per_class": {
+      "cifar10": 500,
+      "stl10": 500,
+      "pets": null
+    },
+    "models": [
+      "clip",
+      "siglip",
+      "dinov2",
+      "vit_sup"
+    ],
+    "baselines": [
+      "raw_pixels",
+      "random"
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "baseline_seeds": [
+      0,
+      1,
+      2
+    ],
+    "abl_seeds": [
+      0
+    ],
+    "tsne": {
+      "perplexity": 30,
+      "init": "pca"
+    },
+    "umap": {
+      "n_neighbors": 15,
+      "min_dist": 0.1
+    },
+    "pca_pre": 50,
+    "k_fid": [
+      10,
+      50
+    ],
+    "dist_corr_n": 1000,
+    "n_boot": 1000,
+    "batch": 128,
+    "subsample_seed": 0,
+    "ablation_dataset": "cifar10",
+    "emb_dir": "embeddings",
+    "out_dir": "results",
+    "data_dir": "data"
+  },
+  "checkpoints": {
+    "clip": "openai/clip-vit-base-patch16",
+    "siglip": "google/siglip-base-patch16-224",
+    "dinov2": "facebook/dinov2-base",
+    "vit_sup": "google/vit-base-patch16-224"
+  },
+  "environment": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "umap-learn": "0.5.12",
+    "statsmodels": "0.15.0",
+    "matplotlib": "3.10.0",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.22.1",
+    "torchvision": "0.29.1+cu130"
+  },
+  "python": "3.13.16",
+  "subsample_idx_files": [
+    "embeddings/cifar10_labels.npz",
+    "embeddings/stl10_labels.npz",
+    "embeddings/pets_labels.npz"
+  ]
+}

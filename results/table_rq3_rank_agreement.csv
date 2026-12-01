@@ -1,0 +1,10 @@
+dataset,dr,rank_NMI_clip,rank_NMI_siglip,rank_NMI_dinov2,rank_NMI_vit_sup,rank_T10_clip,rank_T10_siglip,rank_T10_dinov2,rank_T10_vit_sup,kendall_tau,same_ranking
+cifar10,pca,4,3,1,2,2,4,3,1,0.0,False
+cifar10,tsne,4,3,1,2,4,3,1,2,1.0,True
+cifar10,umap,4,3,1,2,4,3,1,2,1.0,True
+stl10,pca,2,3,4,1,2,3,4,1,1.0,True
+stl10,tsne,2,3,4,1,4,3,2,1,0.0,False
+stl10,umap,2,3,4,1,4,3,2,1,0.0,False
+pets,pca,4,3,1,2,4,2,1,3,0.6666666666666669,False
+pets,tsne,4,3,1,2,4,3,1,2,1.0,True
+pets,umap,4,3,1,2,4,3,1,2,1.0,True
